@@ -1,16 +1,16 @@
 // src/components/Footer/Footer.tsx
-import type { HTMLAttributes } from "react";
+import type { HTMLAttributes } from 'react'
 // @ts-expect-error CSS modules are resolved by the bundler; TypeScript may lack their ambient declaration.
-import styles from "./Footer.module.css";
+import styles from './Footer.module.css'
 
 export interface FooterLink {
-  label: string;
-  href: string;
+  label: string
+  href: string
 }
 
 export interface FooterProps extends HTMLAttributes<HTMLElement> {
-  links?: FooterLink[];
-  copyright?: string;
+  links?: FooterLink[]
+  copyright?: string
 }
 
 export function Footer({
@@ -20,7 +20,7 @@ export function Footer({
   ...rest
 }: FooterProps) {
   return (
-    <footer className={`${styles.footer} ${className ?? ""}`} {...rest}>
+    <footer className={`${styles.footer} ${className ?? ''}`} {...rest}>
       {links.length > 0 && (
         <nav aria-label="Footer">
           <ul className={styles.links}>
@@ -34,5 +34,5 @@ export function Footer({
       )}
       <p className={styles.copyright}>{copyright}</p>
     </footer>
-  );
+  )
 }
