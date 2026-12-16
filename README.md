@@ -1,5 +1,6 @@
-# vite-plus-starter
+# vite-plus-start
 
+![alt text](<Screenshot 2026-12-16 at 15.30.58.png>)
 A starter for creating a Vite Plus project.
 
 ## Development
