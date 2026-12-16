@@ -10,7 +10,7 @@ function Preview() {
         { label: 'Privacy', href: '#privacy' },
         { label: 'Contact', href: '#contact' },
       ]}
-      copyright="© 2026 Hoang Oy Ab"
+      companyName="Hoang Oy Ab"
     />
   )
 }

@@ -10,15 +10,12 @@ export interface FooterLink {
 
 export interface FooterProps extends HTMLAttributes<HTMLElement> {
   links?: FooterLink[]
-  copyright?: string
+  companyName?: string
 }
 
-export function Footer({
-  links = [],
-  copyright = `© ${new Date().getFullYear()}`,
-  className,
-  ...rest
-}: FooterProps) {
+export function Footer({ links = [], companyName, className, ...rest }: FooterProps) {
+  const copyright = `© ${new Date().getFullYear()}${companyName ? ` ${companyName}` : ''}`
+
   return (
     <footer className={`${styles.footer} ${className ?? ''}`} {...rest}>
       {links.length > 0 && (
