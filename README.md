@@ -33,15 +33,15 @@ Import the component and provide footer links and an optional company name:
 import { Footer } from './src/components/Footer/Footer'
 
 function App() {
-  return (
-    <Footer
-      companyName="Acme Inc."
-      links={[
-        { label: 'About', href: '/about' },
-        { label: 'Privacy', href: '/privacy' },
-      ]}
-    />
-  )
+    return (
+        <Footer
+            companyName="Acme Inc."
+            links={[
+                { label: 'About', href: '/about' },
+                { label: 'Privacy', href: '/privacy' },
+            ]}
+        />
+    )
 }
 ```
 
